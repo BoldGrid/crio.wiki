@@ -1,8 +1,7 @@
-# Summary #
 Some Inspirations theme designs require special custom classes to be added to elements to provide the niche designs we're working on. This is due to either limitations in the core functionality of Crio or the underlying BoldGrid Theme Framework, or due to limitations in the Post and Page Builder's ability to facilitate these customizations. Sometimes, the capability is there, but would cause undue complication for the users to implement these styles via the theme or builder functionality.
 
 
-## Split Hero Design ##
+# Split Hero Design #
 A Split hero design creates a header split down the center of the screen, with a solid color ( palette position 4 ) on the left side, and a background image on the right side. A translucent grey overlay is added to the top right side of the upper row to facilitate readability of the content on the top row.
 
 ### Classes ###
