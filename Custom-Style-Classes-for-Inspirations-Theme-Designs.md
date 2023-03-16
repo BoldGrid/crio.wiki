@@ -32,7 +32,7 @@ A Split hero design creates a header split down the center of the screen, with a
 
 		&::before {
 			content: "";
-			background: linear-gradient(to right, var( --color-4) 50%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 50%, rgba(0,0,0,0) 100% );
+			background: linear-gradient(to right, var( --color-4) 50%, rgba(0,0,0,0) 50%, rgba(0,0,0,0) 50%, rgba(0,0,0,0) 100% );
 			position: absolute;
 			top: 0;
 			bottom: 0;
